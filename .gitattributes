@@ -1,0 +1,20 @@
+# Default: let Git store LF in the repo; check out as-is on each platform.
+# Zig source and build files are LF-native, so force LF in the working tree
+# to avoid the "LF will be replaced by CRLF" warning.
+* text=auto eol=lf
+
+# Zig files are always LF
+*.zig text eol=lf
+*.zon text eol=lf
+
+# Windows-only scripts keep CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files
+*.zip binary
+*.png binary
+*.ico binary
+*.exe binary
+*.pdb binary

@@ -1,0 +1,30 @@
+# Zig build cache and outputs
+.zig-cache/
+zig-out/
+zig-cache/
+
+# Build artifacts
+*.exe
+*.pdb
+*.zip
+*.obj
+*.lib
+
+# Logs and local env
+*.log
+.env
+.env.local
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows reserved device names that can be created by mistake in MSYS shells
+nul
+CON
+PRN
+AUX
